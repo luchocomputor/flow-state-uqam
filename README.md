@@ -6,8 +6,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img width="420" alt="Pipeline: EEG, multivariate EMD into 6 joint modes, Wigner-Ville band energies and Riemannian tangent vectors, fused in an SVM" src="assets/pipeline-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/uqam-strip-dark.svg">
+  <img alt="Left: Apex Legends gameplay with a probe circle at the screen edge. Right: during matches, a streak of missed probes is labelled engaged; probes hit in the lobby are labelled rest; the model sees only the 10 seconds of EEG before each probe and must tell engaged from rest on players it has never seen." src="assets/uqam-strip-light.svg">
 </picture>
 </p>
 
@@ -36,6 +36,13 @@ Not in the repository:
 - The per-subject recentring of the covariance matrices that the paper applies before the tangent-space projection. Here the tangent vectors are z-scored within each subject, without that step.
 
 ## The method
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img width="420" alt="Pipeline: EEG, multivariate EMD into 6 joint modes, Wigner-Ville band energies and Riemannian tangent vectors, fused in an SVM" src="assets/pipeline-light.svg">
+</picture>
+</p>
 
 | Step | What it does | Code |
 |---|---|---|
